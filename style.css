@@ -42,7 +42,7 @@ main {
 .view-1 img {
   width: 100%;
   -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   border-radius: 1rem;
 }
 
@@ -62,19 +62,24 @@ main {
   font-weight: 200;
   opacity: 0.8;
 }
-.view-2 .top h1 {
+.view-2 .top h2 {
   font-weight: 400;
   font-size: 3rem;
   width: 90%;
 }
-.view-2 .top button {
+.view-2 .top .values-link {
   padding: 1rem;
-  border: 0.7rem;
   border-radius: 0.5em;
   width: -moz-fit-content;
   width: fit-content;
   background-color: black;
   color: rgb(255, 248, 214);
+  font: 0.833333rem Arial, sans-serif;
+  text-decoration: none;
+}
+.view-2 .top .values-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -4px;
 }
 .view-2 .line {
   background-color: black;
@@ -94,7 +99,7 @@ main {
   width: 4rem;
   aspect-ratio: 1/1;
 }
-.view-2 .bottom .elem h1 {
+.view-2 .bottom .elem h3 {
   font-size: 2.5rem;
   font-weight: 400;
 }
@@ -117,7 +122,7 @@ main {
     width: 60%;
     justify-content: space-between;
   }
-  .view-2 .top h1 {
+  .view-2 .top h2 {
     font-size: 6rem;
   }
   .view-2 .line {
@@ -132,4 +137,6 @@ main {
     width: 100%;
     align-self: stretch;
   }
-}/*# sourceMappingURL=style.css.map */
+}
+
+/*# sourceMappingURL=style.css.map */

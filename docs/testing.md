@@ -41,7 +41,7 @@ Keep a directory containing the original eight files and `SHA256.json` with a ha
 
 The script makes before-and-after captures of the original content area at nine exact viewport widths. It compares geometry and reports PNG hashes. Browser paint and image sampling can produce differing hashes for the same geometry. Review regions with differences when assessing visual fidelity. Original asset byte checks are independent of PNG comparison.
 
-In the final local capture, all nine original/current PNG pairs matched byte for byte. The comparison excludes the newly added footer below the original main content. The separate keyboard check includes the footer.
+The initial branding pass matched the original content area at all nine widths. The current captures include intentional copy and control changes. Use `-AllowLayoutChanges` when comparing this revision with the imported baseline. Separate keyboard checks cover link focus, activation, the destination and the footer.
 
 ## Manual checks
 
@@ -49,8 +49,8 @@ In the final local capture, all nine original/current PNG pairs matched byte for
 | --- | --- |
 | Read top to bottom at 320 px | Content must remain accessible through vertical scrolling. |
 | Compare 1019 and 1020 px | Expect the outer divider orientation and values arrangement to change together. |
-| Tab through the document | Check focus on the demonstration button and footer links. |
-| Read with a screen reader | Check the hero description, landmarks and repeated first-level headings. |
+| Tab through the document | Check focus on the values and footer links. |
+| Read with a screen reader | Check the hero description, landmarks and the consecutive heading levels. |
 | Zoom on a desktop browser | Verify content reflows as the CSS viewport moves through the breakpoint. |
 | Open in Firefox and Safari when available | Compare computed layout and request results. System fonts may wrap differently. |
 

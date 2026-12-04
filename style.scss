@@ -40,6 +40,7 @@ main{
     }
     img{
         width: 100%;
+        -o-object-fit: cover;
         object-fit: cover;
         border-radius: 1rem;
     }
@@ -58,18 +59,25 @@ main{
         p{
             @include light-wieght-font;
         }
-        h1{
+        h2{
             font-weight: 400;
             font-size: 3rem;
             width: 90%;
         }
-        button{
+        .values-link{
             padding: 1rem;
-            border: 0.7rem;
             border-radius: 0.5em;
+            width: -moz-fit-content;
             width: fit-content;
             background-color: black;
             color: rgb(255,248,214);
+            font: 0.833333rem Arial, sans-serif;
+            text-decoration: none;
+
+            &:focus-visible{
+                outline: 2px solid currentColor;
+                outline-offset: -4px;
+            }
         }
     }
     .line{
@@ -91,7 +99,7 @@ main{
                 width: 4rem;
                 aspect-ratio: 1/1;
             }
-            h1{
+            h3{
                 font-size: 2.5rem;
                 font-weight: 400;
             }
@@ -120,7 +128,7 @@ main{
             width: 60%;
             justify-content: space-between;
 
-            h1{
+            h2{
                 font-size: 6rem;
             }
         }

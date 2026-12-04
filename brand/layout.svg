@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="350" viewBox="0 0 880 350" role="img" aria-labelledby="title desc">
+  <title id="title">Flexora layout at the 1020 CSS pixel breakpoint</title>
+  <desc id="desc">On narrow screens the values introduction is above the three values. On wide screens it is on the left and the three values stay stacked on the right.</desc>
+  <rect width="880" height="350" fill="#fff8d6"/>
+  <g font-family="system-ui,sans-serif" fill="#171717" font-size="16">
+    <text x="39" y="37">Below 1020 px</text>
+    <text x="339" y="37">1020 px and wider</text>
+    <text x="57" y="94">Hero</text><text x="57" y="160">Values introduction</text>
+    <text x="57" y="211">Vision</text><text x="57" y="252">Innovation</text><text x="57" y="294">Connection</text>
+    <text x="360" y="94">Hero</text><text x="360" y="159">Values introduction</text>
+    <text x="644" y="159">Vision</text><text x="644" y="213">Innovation</text><text x="644" y="268">Connection</text>
+  </g>
+  <g fill="none" stroke="#171717" stroke-width="2">
+    <rect x="39" y="53" width="238" height="265" rx="8"/><path d="M56 116h204m-204 67h204m-204 43h204m-204 42h204"/>
+    <rect x="339" y="53" width="501" height="265" rx="8"/><path d="M359 116h461m-195 19v165m18-123h177m-177 55h177"/>
+  </g>
+</svg>

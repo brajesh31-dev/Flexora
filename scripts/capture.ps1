@@ -1,6 +1,7 @@
 param(
     [Parameter(Mandatory)][string]$Baseline,
-    [string]$Chrome = 'C:/Program Files/Google/Chrome/Application/chrome.exe'
+    [string]$Chrome = 'C:/Program Files/Google/Chrome/Application/chrome.exe',
+    [switch]$AllowLayoutChanges
 )
 $ErrorActionPreference = 'Stop'
 $project = Split-Path $PSScriptRoot -Parent
@@ -73,9 +74,10 @@ try {
             }
             if ($variant -eq 'original') {
                 $originalMetrics = $metrics
-            } elseif ($metrics.height -ne $originalMetrics.height -or $metrics.scrollWidth -ne $originalMetrics.scrollWidth) {
+            } elseif (!$AllowLayoutChanges -and ($metrics.height -ne $originalMetrics.height -or $metrics.scrollWidth -ne $originalMetrics.scrollWidth)) {
                 throw "Original main geometry differs at ${width}px."
             }
+            if ($metrics.scrollWidth -gt $width) { throw "Horizontal overflow at ${width}px ($variant)." }
             $capture = Invoke-Browser 'Page.captureScreenshot' @{
                 format = 'png'; captureBeyondViewport = $true
                 clip = @{x = 0; y = 0; width = $width; height = [Math]::Ceiling($metrics.bottom); scale = 1}
@@ -85,7 +87,7 @@ try {
         }
         $before = (Get-FileHash (Join-Path $Baseline "exact-$width.png")).Hash
         $after = (Get-FileHash (Join-Path $destination "$width.png")).Hash
-        $comparison = if ($before -eq $after) { 'PNG match' } else { 'PNG differs; main geometry matches' }
+        $comparison = if ($before -eq $after) { 'PNG match' } else { 'PNG differs' }
         Write-Output "${width}px $($metrics.mode); document width $($metrics.scrollWidth)px; $comparison"
     }
     $null = Invoke-Browser 'Emulation.setDeviceMetricsOverride' @{

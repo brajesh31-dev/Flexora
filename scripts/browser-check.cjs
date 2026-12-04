@@ -35,8 +35,14 @@ async function check() {
                 assert.deepEqual(results.violations.map(violation => violation.id), []);
             }
         }
+        assert.equal(await page.locator('h1').count(), 1);
+        assert.equal(await page.locator('.view-2 h2').count(), 1);
+        assert.equal(await page.locator('#values h3').count(), 3);
         await page.keyboard.press('Tab');
-        assert.equal(await page.locator(':focus').innerText(), 'Our Service');
+        assert.equal(await page.locator(':focus').innerText(), 'Our Values');
+        await page.keyboard.press('Enter');
+        assert.equal(new URL(page.url()).hash, '#values');
+        assert.equal(await page.locator(':focus').getAttribute('id'), 'values');
         await page.keyboard.press('Tab');
         assert.equal(await page.locator(':focus').getAttribute('href'), 'https://github.com/brajesh31-dev');
         await page.keyboard.press('Tab');

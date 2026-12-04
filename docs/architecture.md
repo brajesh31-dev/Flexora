@@ -58,9 +58,9 @@ The stylesheet is render-blocking because styles affect layout. Images can load 
 
 ## Navigation and interaction
 
-The homepage has no navigation menu or routes. Use scrolling to read the document. The imported button remains a native button and has no action attached. The footer links out to GitHub and the portfolio using ordinary anchors. The 404 page has a single home link using the Pages repository prefix.
+The homepage has no navigation menu or routes. Read by scrolling or use **Our Values** to jump to the values list. The footer links out to GitHub and the portfolio using ordinary anchors. The 404 page has a single home link using the Pages repository prefix.
 
-To inspect interaction, tab from the start of the page. Observe the button and then the two footer links. Press Enter on a footer link to verify normal navigation. Open the external URL in a new browser session during testing if you need to retain the local preview.
+To inspect interaction, tab from the start of the page. Observe the button and then the two footer links. Press Enter on **Our Values** to reach the list, then on a footer link to verify normal navigation. Open the external URL in a new browser session during testing if you need to retain the local preview.
 
 ## Source-to-artifact boundaries
 

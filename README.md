@@ -107,7 +107,7 @@ A browser check is configured in CI. It checks image loading, layout direction a
 
 ## Deployment and search
 
-The target URL is [Flexora on GitHub Pages](https://brajesh31-dev.github.io/Flexora/). Public publication depends on clearance for the imported page and artwork. [Deployment](docs/deployment.md) covers the Actions setting, artifact layout, verification and recovery. The homepage uses a canonical URL, Open Graph, social card and JSON-LD. The [SEO guide](docs/seo.md) covers sitemap submission and crawler validation.
+The site is published through GitHub Pages at [Flexora](https://brajesh31-dev.github.io/Flexora/). The [provenance notice](NOTICE.md) records the maintainer's publication authorization and the scope of the license. [Deployment](docs/deployment.md) covers the Actions setting, artifact layout, verification and recovery. The homepage uses a canonical URL, Open Graph, social card and JSON-LD. The [SEO guide](docs/seo.md) covers sitemap submission and crawler validation.
 
 ## Repository status
 

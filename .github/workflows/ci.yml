@@ -1,0 +1,40 @@
+name: Validate Flexora
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: flexora-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - run: python3 scripts/check.py --stage .pages
+      - name: Scan tracked text for common credential formats
+        run: |
+          if git grep -IlE 'github_pat_[[:alnum:]_]{30,}|gh[pousr]_[[:alnum:]]{30,}|AKIA[A-Z0-9]{16}|BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY' -- . ':!.github/workflows/ci.yml'; then
+            exit 1
+          else
+            status=$?
+            test "$status" -eq 1
+          fi
+      - name: Validate HTML and parse CSS
+        run: |
+          npx --yes html-validate@9.7.1 index.html 404.html
+          npx --yes prettier@3.5.3 style.css --debug-check
+      - name: Check Chromium responsive layout and accessibility
+        run: |
+          npm install --no-save --no-package-lock playwright@1.56.1 @axe-core/playwright@4.10.2
+          npx playwright install --with-deps chromium
+          node scripts/browser-check.cjs

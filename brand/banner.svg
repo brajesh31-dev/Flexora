@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Flexora</title>
+  <desc id="desc">Responsive web design study maintained by Brajesh Kumar.</desc>
+  <rect width="1200" height="630" fill="#fff8d6"/>
+  <rect x="32" y="32" width="1136" height="566" rx="24" fill="none" stroke="#171717" stroke-width="2"/>
+  <path d="M102 183h90v21h-69v24h51v21h-51v36h-21z" fill="#171717"/>
+  <circle cx="182" cy="273" r="12" fill="#171717"/>
+  <text x="98" y="415" font-family="system-ui,sans-serif" font-size="105" fill="#171717">Flexora</text>
+  <text x="104" y="488" font-family="system-ui,sans-serif" font-size="32" fill="#171717">A responsive web design study</text>
+  <g fill="none" stroke="#171717" stroke-width="3">
+    <rect x="723" y="182" width="339" height="222" rx="14"/>
+    <path d="M747 225h288m-288 34h288m-288 33h288m-110 0v86"/>
+    <rect x="826" y="335" width="107" height="176" rx="14" fill="#fff8d6"/>
+    <path d="M844 371h71m-71 29h71m-71 29h71m-71 29h71"/>
+  </g>
+</svg>

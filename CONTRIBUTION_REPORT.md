@@ -2,7 +2,7 @@
 
 ## Imported snapshot and current work
 
-The workspace contained eight files and no Git metadata: an HTML page, Sass and compiled CSS plus source map, one WebP and three PNGs. The original stylesheet family and artwork are kept byte-exact. The HTML adds maintainer identity, metadata, a photo description and a footer, with an explicit button type and preserved original action.
+The workspace contained eight files and no Git metadata: an HTML page, Sass and compiled CSS plus source map, one WebP and three PNGs. The original artwork remains byte-exact. The initial enhancement added maintainer identity, metadata, a photo description and a footer. The follow-up corrected heading levels and copy, and replaced the inactive button with an in-page link. The stylesheets retain the original layout and breakpoint.
 
 | Work area | Local contribution |
 | --- | --- |

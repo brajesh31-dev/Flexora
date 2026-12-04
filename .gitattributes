@@ -1,0 +1,7 @@
+* text=auto
+*.png binary
+*.webp binary
+/index.html -text whitespace=cr-at-eol
+/style.css -text whitespace=cr-at-eol
+/style.scss -text whitespace=cr-at-eol
+/style.css.map -text

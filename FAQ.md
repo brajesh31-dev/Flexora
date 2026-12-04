@@ -12,9 +12,9 @@ No. Open `index.html` with a browser or run the [local HTTP preview](INSTALLATIO
 
 The desktop row starts when the CSS viewport reaches 1020 px. A 768 px viewport uses the column layout. [Responsive design](docs/responsive-design.md)
 
-## Why does Our Service appear inactive?
+## Where does Our Values take me?
 
-The button was included as part of the original layout. It has no associated action or destination. [Accessibility](ACCESSIBILITY.md)
+The link moves you to the Vision, Innovation and Connection descriptions. You can activate it with Enter. [Accessibility](ACCESSIBILITY.md)
 
 ## Where is the site published?
 

@@ -38,11 +38,11 @@ The font stack begins with `system-ui` and falls back through common OS fonts to
 | Value titles | 2.5 rem | 2.5 rem | 400 |
 | Eyebrows and values body | Browser default in the system stack | Same | 200 |
 
-The black border, rules and button connect the composition. The button text is `rgb(255, 248, 214)`. The photograph and illustrations supply imagery beyond those CSS colors. The page does not set up a separate custom-property palette or a dark theme.
+The black border, rules and values link connect the composition. The link text is `rgb(255, 248, 214)`. The photograph and illustrations supply imagery beyond those CSS colors. The page does not set up a separate custom-property palette or a dark theme.
 
 ## Spacing and component flow
 
-The body padding and main frame form a consistent outer edge. Flex gaps separate immediate children. The `.top .text` wrapper groups paragraph and headline so the button can be spaced apart at wide widths. The hero heading limits its width to 70%, and the values headline uses 90%, so line breaks depend on font metrics and the available column width.
+The body padding and main frame form a consistent outer edge. Flex gaps separate immediate children. The `.top .text` wrapper groups paragraph and headline so the link can be spaced apart at wide widths. The hero heading limits its width to 70%, and the values headline uses 90%, so line breaks depend on font metrics and the available column width.
 
 ```mermaid
 flowchart LR

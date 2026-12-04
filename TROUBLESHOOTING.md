@@ -23,7 +23,7 @@ Reload with DevTools open, disable the browser cache during the test and inspect
 - For a vertical separator between values, check the nested divider selector in computed styles.
 - For overflow, record the viewport and document scroll width. Look for a long copy string, growing image, or unexpected flex-item minimum size.
 - For different line breaks across platforms, record the font used in the Fonts or Computed pane and the zoom level. Flexora uses an OS-dependent font stack.
-- For an apparently unresponsive **Our Service** button, see [FAQ](FAQ.md). The original demonstration button has no destination.
+- If **Our Values** does not navigate, check the `#values` fragment and verify that keyboard activation focuses the destination.
 
 ## Pages and Actions issues
 

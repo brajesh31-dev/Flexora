@@ -19,7 +19,7 @@ Open the repository in VS Code and follow [Installation](../INSTALLATION.md). Us
 | Add an authorized asset | Confirm and record source and permissions first | Use exact case, choose appropriate alt text and add the asset to the staging allowlist. |
 | Update docs | Relevant topic file | Follow existing heading patterns, use relative links and state what was actually tested. |
 
-The SCSS and generated CSS each remain meaningful. An edit to the output alone can be overwritten by the next compile. The repository snapshot does not establish the original Sass command. A candidate command for a deliberate future compiler migration is `npx sass --style=expanded style.scss style.css`; compare formatting, output declarations, source-map behavior and existing prefixes first.
+The SCSS and generated CSS each remain meaningful. An edit to the output alone can be overwritten by the next compile. Regenerate the CSS and source map with `npx sass@1.93.2 --style=expanded style.scss style.css`, then inspect the generated diff and run the browser checks.
 
 ## Validate and commit
 

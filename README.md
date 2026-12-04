@@ -117,8 +117,8 @@ The site is published through GitHub Pages at [Flexora](https://brajesh31-dev.gi
 | Stars | 0 |
 | Forks | 0 |
 | Technical guides and index | 13 |
-| Latest completed main CI run | no completed run |
-| Latest Pages deployment status | no deployment recorded |
+| Latest completed main CI run | success |
+| Latest Pages deployment status | success |
 <!-- repo-status:end -->
 
 The automation updates only this status section at 09:00 and 21:00 IST or when dispatched manually. It queries repository metrics and the latest recorded CI and Pages state. See [Automation](docs/automation.md).

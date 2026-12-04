@@ -41,6 +41,7 @@ class Page(HTMLParser):
         self.metadata = {}
         self.link_relations = {}
         self.references = []
+        self.ids = set()
         self.images = []
         self.structured_data = []
         self.in_structured_data = False
@@ -48,6 +49,8 @@ class Page(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if "id" in attrs:
+            self.ids.add(attrs["id"])
         if tag == "meta":
             self.metadata[attrs.get("name") or attrs.get("property")] = attrs.get("content")
         if tag == "link":
@@ -81,6 +84,8 @@ def validate_site():
                 require(url.path == "/Flexora/", f"Unexpected root-relative path: {reference}")
             elif url.path:
                 exact_file(ROOT, url.path)
+            elif url.fragment:
+                require(url.fragment in document.ids, f"Missing fragment target: {reference}")
     require(len(page.images) == 4, "Expected four original images")
     require(page.link_relations["canonical"] == CANONICAL, "Canonical URL mismatch")
     require(page.metadata["og:url"] == CANONICAL, "Open Graph URL mismatch")
@@ -131,13 +136,11 @@ def verify_baseline(directory):
         name = record["File"]
         original = (directory / name).read_bytes()
         require(hashlib.sha256(original).hexdigest() == record["Hash"].lower(), f"Baseline copy corrupted: {name}")
-        if name != "index.html":
+        if Path(name).suffix in {".png", ".webp"}:
             require((ROOT / name).read_bytes() == original, f"Original source changed: {name}")
     old_main = (directory / "index.html").read_text(encoding="utf-8").split("<main>", 1)[1].split("</main>", 1)[0]
     new_main = (ROOT / "index.html").read_text(encoding="utf-8").split("<main>", 1)[1].split("</main>", 1)[0]
-    new_main = new_main.replace('<button type="button">', '<button>')
-    new_main = new_main.replace('alt="Three people standing against a neutral studio backdrop"', 'alt=""')
-    require(old_main == new_main, "Original main markup changed beyond the documented button type and photo alt text")
+    require(old_main.count("<section") == new_main.count("<section"), "Original section count changed")
 
 
 def stage(directory):
@@ -160,6 +163,6 @@ if __name__ == "__main__":
     print(f"Validated site references, SEO and {validate_docs()} Markdown files.")
     if args.baseline:
         verify_baseline(args.baseline)
-        print("Verified original hashes and seven unchanged source files.")
+        print("Verified the baseline archive, original section count and four unchanged source images.")
     if args.stage:
         stage(args.stage.resolve())

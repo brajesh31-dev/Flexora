@@ -1,6 +1,6 @@
 # Flexora provenance and licensing scope
 
-Brajesh Kumar maintains Flexora. The [MIT license](LICENSE) covers newly authored repository material contributed under that license. The imported page, its styling and its four raster assets require independent provenance review before redistribution. A repository license label identifies the license text and cannot establish rights to every file.
+Brajesh Kumar maintains Flexora. The [MIT license](LICENSE) covers newly authored repository material contributed under that license. The maintainer authorized publishing the imported page, styling, raster assets and derived screenshots in the Flexora repository and on GitHub Pages. The original authorship and third-party reuse terms remain undocumented. A repository license label identifies the license text and cannot establish rights to every file.
 
 ## Imported material
 

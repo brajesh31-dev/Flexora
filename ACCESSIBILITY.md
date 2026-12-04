@@ -8,9 +8,9 @@ Flexora is a static responsive design study. The existing layout is preserved wh
 | --- | --- |
 | Landmarks | A main landmark groups the studio content, with a separate footer. |
 | Reading order | Values follow the hero in source order at every width. |
-| Headings | Original components use multiple first-level headings. Improving the outline would affect CSS selectors and needs a scoped visual regression check. |
+| Headings | One level-one heading introduces the studio, a level-two heading introduces the values, and each value uses a level-three heading. |
 | Images | The hero has descriptive alternative text. The three decorative icons have empty alt attributes. |
-| Keyboard | The native button and footer links receive focus. The button has no action. |
+| Keyboard | The values and footer links receive focus. Activating **Our Values** moves focus to the values list. |
 | Contrast | Black and pale button colors provide visible separation. Light body text uses composited opacity, so inspect measured contrast against the actual background. |
 | Motion | The page defines no animation. Test reduced motion if animated content is later added. |
 

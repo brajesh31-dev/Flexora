@@ -4,13 +4,13 @@ Start from the [accessibility statement](../ACCESSIBILITY.md), then record the b
 
 ## Structure and reading
 
-The document language is English. The main landmark encloses the hero and values. The footer is a sibling so readers can distinguish page content from publisher information. The desktop flex row preserves source order. The imported page uses first-level headings for the hero, values intro and three value names. Inspect the resulting heading list before changing tags because original CSS selectors target `h1` within those components.
+The document language is English. The main landmark encloses the hero and values. The footer is a sibling so readers can distinguish page content from publisher information. The desktop flex row preserves source order. The heading order is `h1` for the hero, `h2` for the values introduction and `h3` for each value.
 
 ## Images and navigation
 
 The hero description identifies the people pictured using visible information. The value symbols have empty alt attributes because the adjacent headings identify the sections. Use the accessibility tree in browser DevTools to ensure those symbols do not add redundant announcements.
 
-The native **Our Service** button exposes a button role and can receive focus. Its absence of an action is a known limitation. Check for a visible focus indicator under keyboard input. The footer links use descriptive text and browser-native navigation.
+The **Our Values** link can be activated with Enter and sends keyboard focus to the destination. Check for a visible focus indicator under keyboard input. The footer links use descriptive text and browser-native navigation.
 
 ## Contrast, zoom and motion
 

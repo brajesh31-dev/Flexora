@@ -30,7 +30,7 @@ A single fixed-width composition can force readers to zoom or scroll sideways on
 | Support static hosting | Relative asset paths and a checked, explicit deployment artifact. |
 | Give maintainers a reproducible handoff | Source, testing and publishing procedures live in the [documentation index](docs/README.md). |
 
-The page is a design study. The original **Our Service** button has no action or destination. The footer links to the maintainer's GitHub profile and portfolio. The project has no JavaScript application, site menu, form, backend, CSS Grid or animation. JSON-LD is declarative metadata.
+The page is a design study. The **Our Values** link jumps to the three value descriptions. The footer links to the maintainer's GitHub profile and portfolio. The project has no JavaScript application, site menu, form, backend, CSS Grid or animation. JSON-LD is declarative metadata.
 
 ## Screenshots
 
@@ -97,7 +97,7 @@ Use [Responsive design](docs/responsive-design.md) for breakpoint mechanics, vie
 
 The original design uses system typography, lightweight body copy, thin black rules and a rounded hero photo. The black button uses pale text (`rgb(255, 248, 214)`). The Flexora brand assets reuse those colors in the repository and browser tab.
 
-The main landmark contains both sections. The hero photo has descriptive alternative text. The values icons have empty alternative text because the adjacent headings identify their purpose. The imported page uses multiple first-level headings and a focusable button with no action. [Accessibility](ACCESSIBILITY.md) explains the manual reading-order and keyboard checks and documents those limitations.
+The main landmark contains both sections. The hero photo has descriptive alternative text. The values icons have empty alternative text because the adjacent headings identify their purpose. One page heading introduces the studio, followed by the values heading and three subordinate headings. [Accessibility](ACCESSIBILITY.md) explains the manual reading-order and keyboard checks.
 
 ## Verify changes
 
@@ -137,7 +137,7 @@ The automation updates only this status section at 09:00 and 21:00 IST or when d
 
 ### Read the page as a visitor
 
-Scroll through the introduction, photograph and values. At desktop widths the values headline and details can be seen beside one another. At narrow widths the relationship is sequential. The visual **Our Service** element is an inherited placeholder; the maintainer links at the end provide actual destinations. The [FAQ](FAQ.md) explains what to expect before the public deployment is active.
+Scroll through the introduction, photograph and values. At desktop widths the values headline and details can be seen beside one another. At narrow widths the relationship is sequential. Use **Our Values** to jump to the descriptions or follow the maintainer links at the end. See the [FAQ](FAQ.md) for common questions.
 
 ### Diagnose a missing asset
 

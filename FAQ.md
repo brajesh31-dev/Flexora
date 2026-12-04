@@ -16,9 +16,9 @@ The desktop row starts when the CSS viewport reaches 1020 px. A 768 px viewport 
 
 The button was included as part of the original layout. It has no associated action or destination. [Accessibility](ACCESSIBILITY.md)
 
-## Why is the target Pages link unavailable?
+## Where is the site published?
 
-Public deployment requires verifiable redistribution rights and repository configuration. The publishing workflow and local preview can be reviewed independently. [Deployment](docs/deployment.md)
+Open [Flexora on GitHub Pages](https://brajesh31-dev.github.io/Flexora/). If the public page fails to load, use the local preview while checking the latest Pages workflow. [Deployment](docs/deployment.md)
 
 ## Can I reuse the artwork?
 

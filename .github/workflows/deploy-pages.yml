@@ -1,0 +1,62 @@
+name: Deploy Pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - '*.html'
+      - '*.css'
+      - '*.scss'
+      - '*.map'
+      - '*.png'
+      - '*.webp'
+      - '*.xml'
+      - '*.txt'
+      - 'brand/**'
+      - 'scripts/check.py'
+      - '.github/workflows/deploy-pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  package:
+    # Set after recording public redistribution clearance in NOTICE.md.
+    if: github.ref == 'refs/heads/main' && vars.PAGES_PUBLICATION_CLEARED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - run: python3 scripts/check.py --stage .pages
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        with:
+          path: .pages
+  deploy:
+    needs: package
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+      - name: Verify the public page and asset HTTP responses
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          base="${PAGE_URL%/}/"
+          for asset in '' style.css sitemap.xml brand/logo.svg brand/social.png gMa1QTwfTREWorQeS8C1FpL4t8.webp wedding-ring.png shape.png target.png; do
+            curl --fail --silent --show-error --retry 5 --retry-all-errors --max-time 20 "${base}${asset}" -o /dev/null
+          done
+          curl --fail --silent --show-error "${base}" | grep -F 'Flexora | Responsive Web Design Study'

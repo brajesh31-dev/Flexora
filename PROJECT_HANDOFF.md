@@ -18,4 +18,4 @@ The remote target is `brajesh31-dev/Flexora` and branch `main`. The [deployment 
 
 ## Known constraints
 
-The original heading hierarchy is retained. The original **Our Service** button has no action. Preserve both visual treatment and behavior when handling unrelated requests. Verify on other browser engines separately if needed. [Roadmap](ROADMAP.md) tracks these open items.
+The page uses a single primary heading with nested values headings. **Our Values** jumps to the values list. Preserve the layout and this keyboard behavior when handling unrelated requests. Verify on other browser engines separately if needed. [Roadmap](ROADMAP.md) tracks these open items.

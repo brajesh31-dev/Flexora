@@ -52,7 +52,7 @@ The breakpoint behavior is explained by the browser's evaluation of CSS viewport
 
 The local enhancement adds project identity, search metadata, browser validation, replication documentation and a static publishing configuration. The imported files did not establish individual authorship or an upstream license. See the [contribution report](../CONTRIBUTION_REPORT.md) and [provenance notice](../NOTICE.md).
 
-Important limitations include the original inert CTA, heading levels, absent historical evidence and unresolved public redistribution rights. The configured GitHub Pages workflow represents a deployable mechanism once the project is cleared and the remote settings are configured.
+The follow-up fixed the original inactive control and heading order. Historical evidence and third-party reuse terms remain undocumented. The site is deployed on GitHub Pages with the maintainer's authorization.
 
 ## Conclusion and further work
 

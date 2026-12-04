@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: If you discuss the Flexora repository, cite it and consult NOTICE.md for the authorship and license scope of imported files.
+title: Flexora
+type: software
+repository-code: https://github.com/brajesh31-dev/Flexora
+authors:
+  - name: Flexora project
+contact:
+  - given-names: Brajesh
+    family-names: Kumar
+    website: https://brajesh31.com/

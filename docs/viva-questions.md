@@ -36,7 +36,7 @@ Open the page from the local HTTP preview and show 375 px, 768 px and 1440 px. E
 
 **Why might the page wrap text differently on another computer?** System font selection and browser layout metrics affect glyph measurement.
 
-**What happens when Our Service is activated?** It is a demonstration control without a destination or event handler.
+**What happens when Our Values is activated?** The native link jumps to the values list and moves keyboard focus there.
 
 **How do you find the original SCSS from browser styles?** Open the generated stylesheet in DevTools with source maps enabled and confirm `style.css.map` is available.
 

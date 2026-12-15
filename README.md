@@ -2,7 +2,11 @@
 
 ![Flexora, a responsive web design study](brand/banner.svg)
 
-![HTML, CSS and SCSS](https://img.shields.io/badge/runtime-HTML%20%2B%20CSS-171717)
+![HTML, CSS and SCSS](https://img.shields.io/badge/runtime-HTML%20%2B%20CSS-171717) [![Validate Flexora](https://github.com/brajesh31-dev/Flexora/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/brajesh31-dev/Flexora/actions/workflows/ci.yml)
+
+[🌐 Live design study](https://brajesh31-dev.github.io/Flexora/) · [📷 Viewport gallery](#screenshots) · [🧪 Regression runbook](docs/responsive-regression.md) · [📚 Documentation](docs/README.md)
+
+## Contents
 
 Flexora is a mobile-first creative-studio page maintained by Brajesh Kumar. It demonstrates how an editorial hero and three values can share a single document order while the CSS changes the composition for wider screens.
 

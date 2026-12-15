@@ -23,7 +23,7 @@ The CSS check parses and verifies stable formatting round-tripping without forma
 
 ## Browser matrix
 
-The Playwright script starts a local server bound to loopback and checks the staged site. Its default browser is the Playwright-managed Chromium binary. It checks at 320, 375, 425, 768, 1019, 1020, 1024, 1440 and 1920 CSS pixels. Check targets include layout direction, image availability and overflow. At 320, 768 and 1440 px it also audits WCAG 2 A/AA and 2.1 A/AA axe tags.
+The Playwright script starts a local server bound to loopback and checks the staged site. Its default browser is the Playwright-managed Chromium binary. It checks at 320, 375, 425, 768, 1019, 1020, 1024, 1440 and 1920 CSS pixels. Check targets include layout direction, image availability and overflow. At 320, 768 and 1440 px it also audits WCAG 2 A/AA and 2.1 A/AA axe tags. Another narrow-screen check disables page JavaScript and verifies that headings, images and keyboard navigation to the values region still work.
 
 ```sh
 npm install --no-save --no-package-lock playwright@1.56.1 @axe-core/playwright@4.10.2

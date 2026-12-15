@@ -8,11 +8,11 @@
 
 ## Starting state
 
-This workspace targets `brajesh31-dev/Flexora` on `main`. The intended public URL is [Flexora on GitHub Pages](https://brajesh31-dev.github.io/Flexora/). The imported code, images and derived screenshots require public redistribution clearance. Record file-by-file evidence in the [provenance notice](../NOTICE.md) before pushing those files to the public repository.
+This workspace targets `brajesh31-dev/Flexora` on `main`. The deployed public URL is [Flexora on GitHub Pages](https://brajesh31-dev.github.io/Flexora/). The imported code, images and derived screenshots require public redistribution clearance. The existing deployment is scoped to the maintainer’s authorization recorded in [NOTICE.md](../NOTICE.md). Check new or replaced materials against that notice before pushing them publicly; purely documentary edits do not renew or extend permission.
 
 ## Configure the repository
 
-After clearance and with admin access to Flexora:
+Use these settings when rebuilding or auditing the existing configuration. Do not change a working deployment for a documentation-only edit:
 
 1. In repository settings, set the description to **Mobile-first responsive web design study in HTML, CSS and SCSS**.
 2. Set the website URL to the target Pages URL and use topics such as `responsive-design`, `responsive-website`, `web-development`, `frontend-development`, `mobile-first`, `html`, `css`, `scss`, `flexora`, `brajesh31` and `brajesh31-dev`.

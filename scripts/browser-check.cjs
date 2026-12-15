@@ -49,7 +49,28 @@ async function check() {
         assert.equal(await page.locator(':focus').getAttribute('href'), 'https://brajesh31.com/');
         await page.goto(base + '/404.html');
         assert.equal(await page.getByRole('link', { name: 'Return to Flexora' }).getAttribute('href'), '/Flexora/');
-        console.log('Chromium checks passed at nine widths, including three axe audits, keyboard order and the 404 link.');
+        await context.close();
+
+        // Flexora ships as a static document. A visitor who disables script
+        // must still get the same reading order, artwork and anchor navigation.
+        const staticContext = await browser.newContext({
+            javaScriptEnabled: false,
+            viewport: { width: 390, height: 844 }
+        });
+        try {
+            const staticPage = await staticContext.newPage();
+            await staticPage.goto(base, { waitUntil: 'load' });
+            assert.equal(await staticPage.locator('h1').count(), 1);
+            assert.equal(await staticPage.locator('#values h3').count(), 3);
+            assert.equal(await staticPage.evaluate(() =>
+                Array.from(document.images).every(image => image.complete && image.naturalWidth > 0)), true);
+            await staticPage.keyboard.press('Tab');
+            await staticPage.keyboard.press('Enter');
+            assert.equal(new URL(staticPage.url()).hash, '#values');
+        } finally {
+            await staticContext.close();
+        }
+        console.log('Chromium checks passed at nine widths, including three axe audits, keyboard order, the 404 link and script-disabled navigation.');
     } finally {
         if (browser) await browser.close();
         server.kill();

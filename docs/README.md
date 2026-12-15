@@ -6,7 +6,7 @@ The guides follow the same page from source code to browser layout, verification
 | --- | --- | --- |
 | Understand the page | [Architecture](architecture.md) | Entry point, document hierarchy, asset loading and file boundaries. |
 | Change or inspect styling | [CSS architecture](css-architecture.md) | Selector map, Sass relationship, typography and palette. |
-| Diagnose a viewport change | [Responsive design](responsive-design.md) | One breakpoint, Flexbox geometry and narrow-screen inspection. |
+| Diagnose a viewport change | [Responsive design](responsive-design.md) · [Regression runbook](responsive-regression.md) | One breakpoint, Flexbox geometry and local-to-live inspection. |
 | Run and edit locally | [Developer guide](developer-guide.md) | Safe iteration, asset changes and maintenance. |
 | Validate behavior | [Testing](testing.md) | Chromium checks, capture workflow and evidence limits. |
 | Review inclusion | [Accessibility](accessibility.md) | Practical keyboard, contrast, reading and browser checks. |

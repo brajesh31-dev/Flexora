@@ -120,7 +120,7 @@ The site is published through GitHub Pages at [Flexora](https://brajesh31-dev.gi
 | --- | --- |
 | Stars | 0 |
 | Forks | 0 |
-| Technical guides and index | 13 |
+| Technical guides and index | 14 |
 | Latest completed main CI run | success |
 | Latest Pages deployment status | success |
 <!-- repo-status:end -->

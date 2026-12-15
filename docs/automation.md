@@ -36,3 +36,7 @@ The updater displays stars, forks, documentation count, the latest completed CI 
 ## Failure and recovery
 
 If GitHub rejects the bot's push because main advanced, dispatch again to regenerate from current metadata. If the bot is disallowed from direct pushes by repository policy, keep that policy and inspect the automation's authorized path. If the CI or Pages API returns a permissions error, check the workflow token scope before altering it. For new action versions, review the resolved commit and run the validation workflow.
+
+## Maintain the validation surface
+
+For a pinned checkout update, verify static staging and the full Chromium matrix on the proposed head. Pages and README statistics are separate jobs; a change to CI alone cannot demonstrate a deployment. Keep site changes independent from the bot-written README status block. A published result should identify which source commit passed and which runtime files were actually served.
